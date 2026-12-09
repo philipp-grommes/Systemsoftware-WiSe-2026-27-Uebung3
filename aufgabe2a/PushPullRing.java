@@ -5,8 +5,8 @@ import org.zeromq.ZContext;
 import org.zeromq.ZMQ;
 import java.io.IOException;
 import java.nio.file.Paths;
-import java.util.ArrayList;
 import java.util.List;
+import java.util.ArrayList;
 
 public class PushPullRing implements AutoCloseable {
 
